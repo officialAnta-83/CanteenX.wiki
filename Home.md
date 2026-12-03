@@ -11,5 +11,7 @@ Our website also provides a interface for canteen staffs who can actually view a
 
    **[NOTE: The website is a prototype still now and the process of a functional app is still going on]**
 
+Copyright © 2026 Antabin Das. All rights reserved.
+
 
        
